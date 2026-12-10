@@ -1,0 +1,675 @@
+<?xml version='1.0' encoding='utf-8'?>
+<products>
+  <product id="1">
+    <product_name>Absheron Phone</product_name>
+    <category>Electronics</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>877.81</unit_price_azn>
+  </product>
+  <product id="2">
+    <product_name>Azertex Phone</product_name>
+    <category>Electronics</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>892.22</unit_price_azn>
+  </product>
+  <product id="3">
+    <product_name>Gobustan Phone</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>556.42</unit_price_azn>
+  </product>
+  <product id="4">
+    <product_name>Caspian Phone</product_name>
+    <category>Electronics</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>872.4</unit_price_azn>
+  </product>
+  <product id="5">
+    <product_name>Azertex Laptop</product_name>
+    <category>Electronics</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>835.79</unit_price_azn>
+  </product>
+  <product id="6">
+    <product_name>Gobustan Laptop</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>952.82</unit_price_azn>
+  </product>
+  <product id="7">
+    <product_name>Kura Laptop</product_name>
+    <category>Electronics</category>
+    <brand>Kura</brand>
+    <unit_price_azn>948.18</unit_price_azn>
+  </product>
+  <product id="8">
+    <product_name>Absheron Laptop</product_name>
+    <category>Electronics</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>525.02</unit_price_azn>
+  </product>
+  <product id="9">
+    <product_name>Absheron Headphones</product_name>
+    <category>Electronics</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>724.25</unit_price_azn>
+  </product>
+  <product id="10">
+    <product_name>Gobustan Headphones</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>781.9</unit_price_azn>
+  </product>
+  <product id="11">
+    <product_name>Caspian Headphones</product_name>
+    <category>Electronics</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>240.3</unit_price_azn>
+  </product>
+  <product id="12">
+    <product_name>Azertex Headphones</product_name>
+    <category>Electronics</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>600.92</unit_price_azn>
+  </product>
+  <product id="13">
+    <product_name>Kura Tablet</product_name>
+    <category>Electronics</category>
+    <brand>Kura</brand>
+    <unit_price_azn>756.14</unit_price_azn>
+  </product>
+  <product id="14">
+    <product_name>Bakutech Tablet</product_name>
+    <category>Electronics</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>506.47</unit_price_azn>
+  </product>
+  <product id="15">
+    <product_name>Gobustan Tablet</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>977.29</unit_price_azn>
+  </product>
+  <product id="16">
+    <product_name>Absheron Tablet</product_name>
+    <category>Electronics</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>475.66</unit_price_azn>
+  </product>
+  <product id="17">
+    <product_name>Caspian Smartwatch</product_name>
+    <category>Electronics</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>481.37</unit_price_azn>
+  </product>
+  <product id="18">
+    <product_name>Gobustan Smartwatch</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>880.51</unit_price_azn>
+  </product>
+  <product id="19">
+    <product_name>Azertex Smartwatch</product_name>
+    <category>Electronics</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>950.52</unit_price_azn>
+  </product>
+  <product id="20">
+    <product_name>Kura Smartwatch</product_name>
+    <category>Electronics</category>
+    <brand>Kura</brand>
+    <unit_price_azn>462.81</unit_price_azn>
+  </product>
+  <product id="21">
+    <product_name>Gobustan Monitor</product_name>
+    <category>Electronics</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>557.49</unit_price_azn>
+  </product>
+  <product id="22">
+    <product_name>Caspian Monitor</product_name>
+    <category>Electronics</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>762.8</unit_price_azn>
+  </product>
+  <product id="23">
+    <product_name>Bakutech Monitor</product_name>
+    <category>Electronics</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>913.12</unit_price_azn>
+  </product>
+  <product id="24">
+    <product_name>Kura Monitor</product_name>
+    <category>Electronics</category>
+    <brand>Kura</brand>
+    <unit_price_azn>320.14</unit_price_azn>
+  </product>
+  <product id="25">
+    <product_name>Bakutech Vacuum</product_name>
+    <category>Home</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>176.47</unit_price_azn>
+  </product>
+  <product id="26">
+    <product_name>Caspian Vacuum</product_name>
+    <category>Home</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>178.31</unit_price_azn>
+  </product>
+  <product id="27">
+    <product_name>Azertex Vacuum</product_name>
+    <category>Home</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>110.46</unit_price_azn>
+  </product>
+  <product id="28">
+    <product_name>Kura Vacuum</product_name>
+    <category>Home</category>
+    <brand>Kura</brand>
+    <unit_price_azn>102.59</unit_price_azn>
+  </product>
+  <product id="29">
+    <product_name>Kura Blender</product_name>
+    <category>Home</category>
+    <brand>Kura</brand>
+    <unit_price_azn>124.15</unit_price_azn>
+  </product>
+  <product id="30">
+    <product_name>Azertex Blender</product_name>
+    <category>Home</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>82.41</unit_price_azn>
+  </product>
+  <product id="31">
+    <product_name>Absheron Blender</product_name>
+    <category>Home</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>176.5</unit_price_azn>
+  </product>
+  <product id="32">
+    <product_name>Gobustan Blender</product_name>
+    <category>Home</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>147.69</unit_price_azn>
+  </product>
+  <product id="33">
+    <product_name>Kura Kettle</product_name>
+    <category>Home</category>
+    <brand>Kura</brand>
+    <unit_price_azn>155.17</unit_price_azn>
+  </product>
+  <product id="34">
+    <product_name>Caspian Kettle</product_name>
+    <category>Home</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>162.78</unit_price_azn>
+  </product>
+  <product id="35">
+    <product_name>Bakutech Kettle</product_name>
+    <category>Home</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>66.62</unit_price_azn>
+  </product>
+  <product id="36">
+    <product_name>Azertex Kettle</product_name>
+    <category>Home</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>102.74</unit_price_azn>
+  </product>
+  <product id="37">
+    <product_name>Kura Lamp</product_name>
+    <category>Home</category>
+    <brand>Kura</brand>
+    <unit_price_azn>143.33</unit_price_azn>
+  </product>
+  <product id="38">
+    <product_name>Bakutech Lamp</product_name>
+    <category>Home</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>101.44</unit_price_azn>
+  </product>
+  <product id="39">
+    <product_name>Azertex Lamp</product_name>
+    <category>Home</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>183.27</unit_price_azn>
+  </product>
+  <product id="40">
+    <product_name>Gobustan Lamp</product_name>
+    <category>Home</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>98.59</unit_price_azn>
+  </product>
+  <product id="41">
+    <product_name>Absheron Heater</product_name>
+    <category>Home</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>95.11</unit_price_azn>
+  </product>
+  <product id="42">
+    <product_name>Azertex Heater</product_name>
+    <category>Home</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>189.64</unit_price_azn>
+  </product>
+  <product id="43">
+    <product_name>Bakutech Heater</product_name>
+    <category>Home</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>77.99</unit_price_azn>
+  </product>
+  <product id="44">
+    <product_name>Gobustan Heater</product_name>
+    <category>Home</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>88.03</unit_price_azn>
+  </product>
+  <product id="45">
+    <product_name>Caspian Iron</product_name>
+    <category>Home</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>158.03</unit_price_azn>
+  </product>
+  <product id="46">
+    <product_name>Absheron Iron</product_name>
+    <category>Home</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>61.06</unit_price_azn>
+  </product>
+  <product id="47">
+    <product_name>Kura Iron</product_name>
+    <category>Home</category>
+    <brand>Kura</brand>
+    <unit_price_azn>192.34</unit_price_azn>
+  </product>
+  <product id="48">
+    <product_name>Gobustan Iron</product_name>
+    <category>Home</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>101.73</unit_price_azn>
+  </product>
+  <product id="49">
+    <product_name>Azertex Jacket</product_name>
+    <category>Clothing</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>140.05</unit_price_azn>
+  </product>
+  <product id="50">
+    <product_name>Absheron Jacket</product_name>
+    <category>Clothing</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>140.42</unit_price_azn>
+  </product>
+  <product id="51">
+    <product_name>Gobustan Jacket</product_name>
+    <category>Clothing</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>138.1</unit_price_azn>
+  </product>
+  <product id="52">
+    <product_name>Bakutech Jacket</product_name>
+    <category>Clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>140.45</unit_price_azn>
+  </product>
+  <product id="53">
+    <product_name>Absheron Sneakers</product_name>
+    <category>Clothing</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>147.24</unit_price_azn>
+  </product>
+  <product id="54">
+    <product_name>Bakutech Sneakers</product_name>
+    <category>clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>72.27</unit_price_azn>
+  </product>
+  <product id="55">
+    <product_name>Gobustan Sneakers</product_name>
+    <category>Clothing</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>108.1</unit_price_azn>
+  </product>
+  <product id="56">
+    <product_name>Azertex Sneakers</product_name>
+    <category>Clothing</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>143.86</unit_price_azn>
+  </product>
+  <product id="57">
+    <product_name>Absheron Jeans</product_name>
+    <category>Clothing</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>107.98</unit_price_azn>
+  </product>
+  <product id="58">
+    <product_name>Caspian Jeans</product_name>
+    <category>Clothing</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>112.36</unit_price_azn>
+  </product>
+  <product id="59">
+    <product_name>Gobustan Jeans</product_name>
+    <category>Clothing</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>134.88</unit_price_azn>
+  </product>
+  <product id="60">
+    <product_name>Bakutech Jeans</product_name>
+    <category>Clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>51.46</unit_price_azn>
+  </product>
+  <product id="61">
+    <product_name>Bakutech Shirt</product_name>
+    <category>Clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>139.5</unit_price_azn>
+  </product>
+  <product id="62">
+    <product_name>Absheron Shirt</product_name>
+    <category>Clothing</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>149.51</unit_price_azn>
+  </product>
+  <product id="63">
+    <product_name>Kura Shirt</product_name>
+    <category>Clothing</category>
+    <brand>Kura</brand>
+    <unit_price_azn>91.67</unit_price_azn>
+  </product>
+  <product id="64">
+    <product_name>Gobustan Shirt</product_name>
+    <category>Clothing</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>101.35</unit_price_azn>
+  </product>
+  <product id="65">
+    <product_name>Caspian Coat</product_name>
+    <category>Clothing</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>85.13</unit_price_azn>
+  </product>
+  <product id="66">
+    <product_name>Bakutech Coat</product_name>
+    <category>Clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>71.67</unit_price_azn>
+  </product>
+  <product id="67">
+    <product_name>Azertex Coat</product_name>
+    <category>Clothing</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>58.77</unit_price_azn>
+  </product>
+  <product id="68">
+    <product_name>Kura Coat</product_name>
+    <category>Clothing</category>
+    <brand>Kura</brand>
+    <unit_price_azn>72.73</unit_price_azn>
+  </product>
+  <product id="69">
+    <product_name>Bakutech Dress</product_name>
+    <category>Clothing</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>105.01</unit_price_azn>
+  </product>
+  <product id="70">
+    <product_name>Gobustan Dress</product_name>
+    <category>clothing</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>111.56</unit_price_azn>
+  </product>
+  <product id="71">
+    <product_name>Azertex Dress</product_name>
+    <category>Clothing</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>136.28</unit_price_azn>
+  </product>
+  <product id="72">
+    <product_name>Caspian Dress</product_name>
+    <category>Clothing</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>129.76</unit_price_azn>
+  </product>
+  <product id="73">
+    <product_name>Caspian Novel</product_name>
+    <category>Books</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>31.79</unit_price_azn>
+  </product>
+  <product id="74">
+    <product_name>Kura Novel</product_name>
+    <category>Books</category>
+    <brand>Kura</brand>
+    <unit_price_azn>19.51</unit_price_azn>
+  </product>
+  <product id="75">
+    <product_name>Bakutech Novel</product_name>
+    <category>Books</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>38.33</unit_price_azn>
+  </product>
+  <product id="76">
+    <product_name>Azertex Novel</product_name>
+    <category>Books</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>29.11</unit_price_azn>
+  </product>
+  <product id="77">
+    <product_name>Caspian Textbook</product_name>
+    <category>Books</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>12.98</unit_price_azn>
+  </product>
+  <product id="78">
+    <product_name>Bakutech Textbook</product_name>
+    <category>Books</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>39.11</unit_price_azn>
+  </product>
+  <product id="79">
+    <product_name>Kura Textbook</product_name>
+    <category>Books</category>
+    <brand>Kura</brand>
+    <unit_price_azn>37.01</unit_price_azn>
+  </product>
+  <product id="80">
+    <product_name>Gobustan Textbook</product_name>
+    <category>Books</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>9.41</unit_price_azn>
+  </product>
+  <product id="81">
+    <product_name>Caspian Atlas</product_name>
+    <category>Books</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>31.55</unit_price_azn>
+  </product>
+  <product id="82">
+    <product_name>Absheron Atlas</product_name>
+    <category>Books</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>31.51</unit_price_azn>
+  </product>
+  <product id="83">
+    <product_name>Azertex Atlas</product_name>
+    <category>Books</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>26.9</unit_price_azn>
+  </product>
+  <product id="84">
+    <product_name>Gobustan Atlas</product_name>
+    <category>Books</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>20.07</unit_price_azn>
+  </product>
+  <product id="85">
+    <product_name>Azertex Comics</product_name>
+    <category>Books</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>39.4</unit_price_azn>
+  </product>
+  <product id="86">
+    <product_name>Kura Comics</product_name>
+    <category>Books</category>
+    <brand>Kura</brand>
+    <unit_price_azn>12.12</unit_price_azn>
+  </product>
+  <product id="87">
+    <product_name>Absheron Comics</product_name>
+    <category>Books</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>24.37</unit_price_azn>
+  </product>
+  <product id="88">
+    <product_name>Bakutech Comics</product_name>
+    <category>Books</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>22.7</unit_price_azn>
+  </product>
+  <product id="89">
+    <product_name>Absheron Dictionary</product_name>
+    <category>Books</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>31.34</unit_price_azn>
+  </product>
+  <product id="90">
+    <product_name>Gobustan Dictionary</product_name>
+    <category>Books</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>22.01</unit_price_azn>
+  </product>
+  <product id="91">
+    <product_name>Azertex Dictionary</product_name>
+    <category>Books</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>28.67</unit_price_azn>
+  </product>
+  <product id="92">
+    <product_name>Bakutech Dictionary</product_name>
+    <category>Books</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>24.64</unit_price_azn>
+  </product>
+  <product id="93">
+    <product_name>Caspian Football</product_name>
+    <category>Sports</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>90.26</unit_price_azn>
+  </product>
+  <product id="94">
+    <product_name>Absheron Football</product_name>
+    <category>Sports</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>105.47</unit_price_azn>
+  </product>
+  <product id="95">
+    <product_name>Kura Football</product_name>
+    <category>Sports</category>
+    <brand>Kura</brand>
+    <unit_price_azn>41.27</unit_price_azn>
+  </product>
+  <product id="96">
+    <product_name>Bakutech Football</product_name>
+    <category>Sports</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>96.72</unit_price_azn>
+  </product>
+  <product id="97">
+    <product_name>Caspian Dumbbells</product_name>
+    <category>sports</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>82.31</unit_price_azn>
+  </product>
+  <product id="98">
+    <product_name>Absheron Dumbbells</product_name>
+    <category>Sports</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>87.52</unit_price_azn>
+  </product>
+  <product id="99">
+    <product_name>Gobustan Dumbbells</product_name>
+    <category>Sports</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>94.66</unit_price_azn>
+  </product>
+  <product id="100">
+    <product_name>Kura Dumbbells</product_name>
+    <category>sports</category>
+    <brand>Kura</brand>
+    <unit_price_azn>92.17</unit_price_azn>
+  </product>
+  <product id="101">
+    <product_name>Bakutech Yoga Mat</product_name>
+    <category>Sports</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>67.03</unit_price_azn>
+  </product>
+  <product id="102">
+    <product_name>Kura Yoga Mat</product_name>
+    <category>Sports</category>
+    <brand>Kura</brand>
+    <unit_price_azn>29.12</unit_price_azn>
+  </product>
+  <product id="103">
+    <product_name>Gobustan Yoga Mat</product_name>
+    <category>Sports</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>72.49</unit_price_azn>
+  </product>
+  <product id="104">
+    <product_name>Absheron Yoga Mat</product_name>
+    <category>Sports</category>
+    <brand>Absheron</brand>
+    <unit_price_azn>77.53</unit_price_azn>
+  </product>
+  <product id="105">
+    <product_name>Bakutech Bike Helmet</product_name>
+    <category>Sports</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>60.65</unit_price_azn>
+  </product>
+  <product id="106">
+    <product_name>Azertex Bike Helmet</product_name>
+    <category>Sports</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>35.75</unit_price_azn>
+  </product>
+  <product id="107">
+    <product_name>Caspian Bike Helmet</product_name>
+    <category>Sports</category>
+    <brand>Caspian</brand>
+    <unit_price_azn>30.51</unit_price_azn>
+  </product>
+  <product id="108">
+    <product_name>Kura Bike Helmet</product_name>
+    <category>Sports</category>
+    <brand>Kura</brand>
+    <unit_price_azn>69.67</unit_price_azn>
+  </product>
+  <product id="109">
+    <product_name>Kura Tent</product_name>
+    <category>Sports</category>
+    <brand>Kura</brand>
+    <unit_price_azn>69.93</unit_price_azn>
+  </product>
+  <product id="110">
+    <product_name>Gobustan Tent</product_name>
+    <category>Sports</category>
+    <brand>Gobustan</brand>
+    <unit_price_azn>59.25</unit_price_azn>
+  </product>
+  <product id="111">
+    <product_name>Azertex Tent</product_name>
+    <category>Sports</category>
+    <brand>Azertex</brand>
+    <unit_price_azn>55.48</unit_price_azn>
+  </product>
+  <product id="112">
+    <product_name>Bakutech Tent</product_name>
+    <category>Sports</category>
+    <brand>Bakutech</brand>
+    <unit_price_azn>39.49</unit_price_azn>
+  </product>
+</products>
