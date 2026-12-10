@@ -1,0 +1,6 @@
+reject_reason,rows
+invalid_quantity,227
+duplicate_order_id,195
+invalid_date,65
+orphan_customer,62
+price_outlier,29

@@ -1,0 +1,5 @@
+segment,customers,orders,revenue_azn,avg_order_value_azn,revenue_per_customer_azn
+Premium,485,1600,848278.68,530.17,1749.03
+Unknown,224,694,384604.79,554.19,1716.99
+VIP,250,768,391710.27,510.04,1566.84
+Regular,471,1502,698463.08,465.02,1482.94

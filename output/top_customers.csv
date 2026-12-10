@@ -1,0 +1,11 @@
+rank,customer_id,full_name,city,segment,orders,total_spent_azn
+1,186,Aysel Abbasov,Sheki,Unknown,4,11652.64
+2,985,Kamran Hasanov,Baku,Premium,5,10197.78
+3,1404,Arzu Rzayev,Mingachevir,Premium,8,9194.44
+4,483,Emil Najafov,Ganja,Premium,10,8597.48
+5,635,Farid Ismayilov,Ganja,Regular,6,8565.33
+6,1131,Aytən Guliyev,Shirvan,Premium,4,8003.31
+7,262,Sevinj Ismayilov,Sheki,Regular,6,7969.1
+8,1253,Tural Jafarov,Sumqayit,Premium,6,7873.15
+9,190,Tural Karimov,Sheki,Premium,8,7782.35
+10,1307,Vusal Abbasov,Sumqayit,VIP,7,7772.15
